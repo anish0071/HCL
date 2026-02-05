@@ -1,0 +1,189 @@
+[
+  {
+    "data": {
+      "is_scam": false,
+      "scam_type": null,
+      "upi_ids": [],
+      "bank_accounts": [],
+      "phishing_links": [],
+      "honeypot_reply": "I am so sorry, I am having trouble with my screen... what did you say?"
+    },
+    "timestamp": "2026-02-05T15:57:45Z",
+    "signature": "AOA6xOM8CaZxlzaGPifillswqVe64hj17C5KTTUR80ohfOhoqad+DpOqN/x9FDwHhkYYVv6Sc42tFF/EsYhdgW9b0sFILew9U8Qvds/did3+VbbWu2pM4x5U1Wkhg2NSfnq6LyuZ36BE9sjZvpFDqZy45uEiQOBlI98xrWE3U8bFxXm/lOCBxUlMjJPrpt1Xp7N7Vyq1aPwKMLnkaUFic+gYA3xljNk7xbOw5xB50vDYGttr9RowluJK5uV5ZNYbwAeb3extOqrqSWWzzPoTQZHyzrNNIsSwXL/kVuXGRrUsDIcDHudxAM/h1f4DjRoYRjpi2HCIMf3qglfve9qtsg=="
+  },
+  {
+    "data": {
+      "is_scam": false,
+      "scam_type": null,
+      "upi_ids": [],
+      "bank_accounts": [],
+      "phishing_links": [],
+      "honeypot_reply": "I am so sorry, I am having trouble with my screen... what did you say?"
+    },
+    "timestamp": "2026-02-05T15:57:47Z",
+    "signature": "e42OP7r1DcwgFWRJkBvBwa8h2jxjWyy4PbAa9OWjMVLs4laOqYDL6E4cPNSwEyJ4xYO9jt+KCpjFBBWodmaZNVzwqsAkTRG0Q3nJQfd0eTmZ2jCJZLlGIM3hETqQqNBDAMOjfQm69gPoSjNG/fBT/lxGwo2jaLC9BCsdFHKJnyd6sXMUyfjTMffYL9urLcLz5QdWFDnDZ919p5dfXOCO94aYer9A96HkBFFzGnA9aobqnjv7U+/HBtdy589z/IGFVlnZdcOdRJOVeyKE8CJBsSNVZjQvAUgggd4GAB0Ne3OTY/XRcyDTpAcPRSjO3kE7tqxrmnSdJcCn9yJbmMbfJQ=="
+  },
+  {
+    "data": {
+      "is_scam": false,
+      "scam_type": null,
+      "upi_ids": [],
+      "bank_accounts": [],
+      "phishing_links": [],
+      "honeypot_reply": "I am so sorry, I am having trouble with my screen... what did you say?"
+    },
+    "timestamp": "2026-02-05T15:57:49Z",
+    "signature": "HAPyYfxgEshQnmJ9YJoxbX/BUCqSxKXDIb9AakfoUfayPtHDslztKbru6aBIo3fqqBFjmgWgkTRkU0JaOTziLq41oRoDXI5qy8mj7OMHQgkmMUMnmHFAF3JeW62yw98dF5xJL6VfBks1+KKwHOaMp5P13Gx6KVZbsZRSb8ZNuS0cfVhBW1kJ0GvmzjeNg1QAhz6KnfonDD1x8f3FnOtcAuS1rGyDOn29re2B3g6DvzjCBeCV12e3bGROmgmkf16PX5X9acyWxF7pP8nkOtMBF0J2mbbm7lBv/HUBmSfNfDI/Xsgbjf4gr7blI0+6ztNQErHrbD1yuWS0KJFCSOf7qA=="
+  },
+  {
+    "data": {
+      "upi_ids": [
+        "alice@upi"
+      ],
+      "phishing_links": [],
+      "note": "test"
+    },
+    "timestamp": "2026-02-05T16:11:37Z",
+    "signature": "uArNBdS8DInS2okPjx39mFgN+h4lHbS3ftk/31pMc9feXcTMc793Af7lgr8JlvhRXHdaweK+/cSwomkjXhhWhbYnjFHvYRu8k00g0ZGXrWey9ZbadlFA/faxQmz+9ndItk7RrvR3istBtBMlXFa9gai19MDHOjHUyB5EJdWlzFxDRWmL+1Ej9LxAeldrHsTCo7/Lzbf7V0/b7qX4ObrvtvCfpAn5V8zUD9VIAGL0M5V6jSvXgn9X9wE19LTPilNe5qaJh8W8964q2+cB0RRCa8JtfHBKs41RFUUZMo36svU0MutaehzoDKgRGpH5R5dWzWddLECiJcAO0oJNKB1h6g=="
+  },
+  {
+    "data": {
+      "upi_ids": [
+        "alice@upi"
+      ],
+      "phishing_links": [],
+      "note": "test"
+    },
+    "timestamp": "2026-02-05T16:11:38Z",
+    "signature": "IhxD/DUw1nl7NcHG67xtSGl3QqgEOM/91UqTNL8UmTuAGF/gJ2AphCm7VKUWOFB1jCs1ZfmZmmuRYKaNYE5vDP8W/V6/pLBX1zJKTxfcSH5y9+HXyisDXcy+lRsyHCbI/XUqji1/DTtRC5pFwzPxIRn0Fh8BamtIa7vdOVYnQue7KwrR38Oh6eFTeU84GAsfi7LrDg4W0GNTVia9bES1CKyjRz8xosoyAby4HjmktWXuZzaaxJx5AVehJIaVk6y5S4jcLtr37A4QdX2n7jybug6lxYxXmcTMcaTv3xdIyYSRdsSkncUWcDgRC+PD5n3WycX1wLkUbNDowe1wgHJeiw=="
+  },
+  {
+    "data": {
+      "raw": ""
+    },
+    "timestamp": "2026-02-05T17:18:27Z",
+    "signature": "J4GUoDIy7Wpc/LEwRwKMz7YMzJ+hSAQ0y4Nkuy2dZzbi/XSxaunb59pdqc4FBGbMVDaSq8TnKeXtaOMmhj8ztbJp+MXoFO6HX/0Pb/CR+wgCcqzkpEE34Lf/4wLU9ZKOebotdahF6cZ4O0Y3msa/+syigYXKXhqIk26LZ1qKlpTHdipCM/RiVxX7wDYFPk7OZIWjwUTe731ZXDuqMNR4qHR/MaZJ0JgEdATLmsYHb879RvkfRGJ5l5f6AAWVXBVdaoErVb4JMGDWWFABurBFsghTCbF1PJJ7E/Mn1QKcjgvTXlgYkPylGxbkLJWjKEODMMT2ZqtISh6SdJG9p8mEsw=="
+  },
+  {
+    "data": {
+      "is_scam": true,
+      "scam_type": "payment_request",
+      "extracted_entities": {
+        "upi_ids": [
+          "scam@paytm"
+        ],
+        "links": [],
+        "bank_info": []
+      },
+      "honeypot_reply": "Sorry, I can't help with payments. Please contact support."
+    },
+    "timestamp": "2026-02-05T17:23:10Z",
+    "signature": "jRQ4Ha7iUUhWgFEc1/8rHdNwmFsvhSWoQabymABb8Vpncg0fnfAAzbO99OCn46wx0koZD/Mu476Gu1LL5RJy+Dttdl3MPvOOJBLJh3gOIvGA9Zq7XqzCVNYgNGQMv7jmtSwekurkZoyFwS+t0bAuipYVQKjFPXGeB08LONPH3m+d4m+DcDCVRQN9XuUBkgEDQzYX1BS5qG/AdiRHOL2aU2dgWb+achye6IYMIyMT5E8K9TLWncOqzV7vqW1CjJRqwACX271AduKE1CcZ4/iHirRcPe5pQ+2OOTAEHjyL39Ex8xnK+Rt7MpvRNQqAghdxZBXhb8U5OuSWYSY0P3aU6Q=="
+  },
+  {
+    "data": {
+      "is_scam": true,
+      "scam_type": "payment_request",
+      "extracted_entities": {
+        "upi_ids": [
+          "scam@paytm"
+        ],
+        "links": [],
+        "bank_info": []
+      },
+      "honeypot_reply": "Sorry, I can't help with payments. Please contact support."
+    },
+    "timestamp": "2026-02-05T17:30:44Z",
+    "signature": "FfB6JDpt9wjy7hfRf1OaAaI/PrfaVvfHxE0Z9idbQ+1Sj12B9cL/PtSDjtOqZrLEylMhor3EnITz014PxAbV0m6aGfBenVK3Kkc7AEXMAK3sqxGfmh+doMEssIUf1jpWVFG8/5ydiGZSNJW6OzMGiWEUm3qAH/ZZCz5DY0dOI8AmQFztVRZDSDRMLR2IkDUzd16w+lE0zxhmujJwM8G2BcGmAAKY0mQz7B+jdJbaYLu5qK+8WBriClrkbx1UDIKVVV1yiGLPLiUfLa5ecMxXEu9rDc8oT4/yYRwlC6WZLBgz8D1AZOf3hHYYzb9Fv8ioJh4MVtil7y3ZT4ai2u48WA=="
+  },
+  {
+    "data": {
+      "is_scam": true,
+      "scam_type": "UPI Social Engineering",
+      "extracted_entities": {
+        "upi_ids": [
+          "scam@paytm"
+        ],
+        "links": [],
+        "bank_info": []
+      },
+      "honeypot_reply": "Oh dear, I really want to help you with the 500, but I'm a bit confused. Is the UPI button the blue one or the green one? My grandson usually helps me with this...",
+      "confidence_score": 0.98,
+      "risk_level": "CRITICAL"
+    },
+    "timestamp": "2026-02-05T17:39:26Z",
+    "signature": "b0CfXk5a1t29st1ebCQ+yzS3ffoIaynr+WVQ58/Gx7s20gnO9jY4tpP1QcAg0U7Cvo2rgs2ZEZ7nbTllB6PhnHSOPVVhQFIslqnEuVwJCSUual/gLlfV6uBqJGks+DKhIEFO2LtU0r1vG4kv3USpa0BtvfdDTgPi20nPSl+ksR12sTZDqHhzHOuLBZLaJdUDvX5JBu1/8XzAXnM5ihBNIbiOiuP2y7ledkoD5VgLSP4xLt6EynGsTUq0w9n9dPuFF7J5Q/k18Bl6hACu/d8vxg2RXZwgZyVSzHZKd+5hdKK+WtpayNaKqjSXWR9j7qne14j+3BeL1RLO1pKkt2TdSQ=="
+  },
+  {
+    "data": {
+      "is_scam": true,
+      "scam_type": "UPI Social Engineering",
+      "extracted_entities": {
+        "upi_ids": [
+          "scam@paytm"
+        ],
+        "links": [],
+        "bank_info": []
+      },
+      "honeypot_reply": "Oh dear, I really want to help you with the 500, but I'm a bit confused. Is the UPI button the blue one or the green one? My grandson usually helps me with this...",
+      "confidence_score": 0.98,
+      "risk_level": "CRITICAL"
+    },
+    "timestamp": "2026-02-05T17:49:26Z",
+    "signature": "rmzUORTY++EKxTDQYH+pW3wZ2aUrQFfQf24eNmkXUXwW2e3llcr9O7hnTwSxrqdUyLH+KGu7jnB8P10d0ucZedXfEn7Y7nPrk1PK1mVIGkwQB1qLFckBy0qlSj7AvzSnOYGAWcf7wgOVgf8xpRXSZ2SBZGGnp1b1p364vt2S01wWiHMh45DRziGNsijrYZkLG5mZtA6z9FWDH4T3scD17YwrnT3efzIZNahPnOGnXfzbc5DZ3KF1g+MpiORc7yoUnAIDcbn/qhG9lnZWJzjpwsFUOKnJDyJ1U7KCcvSoyZGzAtTHoiy6jV/qME6voGit3QBu8UbbA8Gg0zs6f72aPg=="
+  },
+  {
+    "data": {
+      "is_scam": true,
+      "scam_type": "UPI Social Engineering",
+      "extracted_entities": {
+        "upi_ids": [
+          "scam@paytm"
+        ],
+        "links": [],
+        "bank_info": []
+      },
+      "honeypot_reply": "Oh dear, I really want to help you with the 500, but I'm a bit confused. Is the UPI button the blue one or the green one? My grandson usually helps me with this...",
+      "confidence_score": 0.98,
+      "risk_level": "CRITICAL"
+    },
+    "timestamp": "2026-02-05T17:51:18Z",
+    "signature": "Kq8MMk6zMFw0QkX+IrWSvi38pOocTNErpDH/LWkRVLQWgXmy8XNNAbiq65ulvq2+SA3yE0gCcbvB7kKwfRTl5f7kbXqtJL+YIzBT0rQ6+KDqfOEqS5+U04f7s0U5O4o756grF3tV2dKJwJDEZ+6RmmYTXkiQorxf/FPIHIUcfSwOer4I/U6o37KVdLYQ9Vz44ItcqjgQweNiWlMejJygjYqpNkt9+C0qVPYbU3Q+bwDC1VfdnOug1X68OlYroyrJyJnAHD2c+XWrWlF+ojm7VihDWnSo0tYyJymigMT4tSp/XaOoplygYybGVTKiCBWCilYoMu73L/6CpKvCahyYzQ=="
+  },
+  {
+    "data": {
+      "is_scam": true,
+      "scam_type": "UPI Social Engineering",
+      "extracted_entities": {
+        "upi_ids": [
+          "scam@paytm"
+        ],
+        "links": [],
+        "bank_info": []
+      },
+      "honeypot_reply": "Oh dear, I really want to help you with the 500, but I'm a bit confused. Is the UPI button the blue one or the green one? My grandson usually helps me with this...",
+      "confidence_score": 0.98,
+      "risk_level": "CRITICAL"
+    },
+    "timestamp": "2026-02-05T18:08:30Z",
+    "signature": "L9z48lDRk3OtgzQzTshlK06NZ1eLXg6Hpa7QISKtBRHnYjec7QtKtuzz2Xm+ujyTg2CuRloP25YwRXXnktB2N6s7ZHF6HDoYDJQf2r6ElzeJVZmWSn69GmCMGnicoWatC+pnbgkM2GLvmyhqxtjOPQjIFm806/OhyPJ/dpyGjFkmLCnw6rPYo/juoFgl0dHJWSCuowK7SWgcPQznw2PzJYj+7MVnux1aG8Ex18adgBYIru5YDJYx8oRmr/BK0H/tok0i7TLasl9U7PHiZfc6dKuE+cm67/Rgje14hhWSc70OLHQD5QbppxAH8yZek3bh8vuuJTT2fJtfpfRyp4oVzw=="
+  },
+  {
+    "data": {
+      "is_scam": true,
+      "scam_type": "UPI Social Engineering",
+      "extracted_entities": {
+        "upi_ids": [
+          "scam@paytm"
+        ],
+        "links": [],
+        "bank_info": []
+      },
+      "honeypot_reply": "Oh dear, I really want to help you with the 500, but I'm a bit confused. Is the UPI button the blue one or the green one? My grandson usually helps me with this...",
+      "confidence_score": 0.98,
+      "risk_level": "CRITICAL"
+    },
+    "timestamp": "2026-02-05T18:10:27Z",
+    "signature": "v4aXBav1N4qGGJh86/6ATPXCspb1nUxTq3izgrz6npWCtvhiuK6GYOnBYVKqC0r7TxMBpN4hnWxgfyR6nYCFFF4r6tsKscG3JIcoXeCA0CvaAj//feXmUprSaXBjmWAxR3X+J4BSg+ehWuxL2xmvKXLgs53ku67niPGFHRrWmt8VAMJxJMaluA0zgwPJiwcTOfd8U9xAtBiXiP5CoHOhEGPDD1m6hpm6woZgpdd93v3az/xc6yxBRMlmhOleHkYbVj1mRAYz9yM0FJBJ8dU4NwXXyL6Iy9j7/AQEVuQEeVgOZmqg0JeDED+Vb+Vli34H3m2CS07xAV4eJV1vW2PEjw=="
+  }
+]
